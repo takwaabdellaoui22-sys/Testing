@@ -1,3 +1,1 @@
-This is a test
-  this is my code
-  print("i love python")
+print("i love python")
